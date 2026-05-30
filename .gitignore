@@ -1,0 +1,43 @@
+# --- Sistema y Agentes ---
+.agents/
+.gemini/
+Thumbs.db
+.DS_Store
+
+# --- IDEs y Editores ---
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+*.sln
+*.docstate
+
+# --- PlatformIO & Arduino ---
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+.mxproject
+/bin/
+/out/
+/build/
+
+# --- Diseño de PCB (KiCad / Altium) ---
+# Copias de seguridad e historiales
+*.bak
+*.kicad_pcb-bak
+*.sch-bak
+*~
+# Archivos temporales de bloqueo de Altium/KiCad
+*.lck
+*.lock
+# Archivos de fabricación generados (Gerbers) - Opcional, pero recomendable generarlos en una subcarpeta
+hardware/gerber/
+hardware/outputs/
+
+# --- Diseño 3D (CAD y Slicers) ---
+# Archivos de caché del laminador (slicer)
+*.gcode
+*.tmp
